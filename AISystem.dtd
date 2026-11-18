@@ -1,0 +1,9 @@
+<!ELEMENT AISystem (activeAgentCount, systemHealth, agents)>
+<!ELEMENT activeAgentCount (#PCDATA)>
+<!ELEMENT systemHealth (#PCDATA)>
+<!ELEMENT agents (TranscribeAgent | ReportScaffoldAgent)*>
+<!ELEMENT TranscribeAgent (agentId, permissions, agentHealth)>
+<!ELEMENT ReportScaffoldAgent (agentId, permissions, agentHealth)>
+<!ELEMENT agentId (#PCDATA)>
+<!ELEMENT permissions (#PCDATA)>
+<!ELEMENT agentHealth (#PCDATA)>

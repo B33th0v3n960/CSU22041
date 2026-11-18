@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE AISystem SYSTEM "AISystem.dtd">
+<AISystem>
+  <activeAgentCount>3</activeAgentCount>
+  <systemHealth>Healthy</systemHealth>
+  <agents>
+    <TranscribeAgent>
+      <agentId>TA001</agentId>
+      <permissions>Transcribe</permissions>
+      <agentHealth>Healthy</agentHealth>
+    </TranscribeAgent>
+    <TranscribeAgent>
+      <agentId>TA002</agentId>
+      <permissions>Transcribe</permissions>
+      <agentHealth>Busy</agentHealth>
+    </TranscribeAgent>
+    <ReportScaffoldAgent>
+      <agentId>RSA001</agentId>
+      <permissions>GenerateScaffold</permissions>
+      <agentHealth>Healthy</agentHealth>
+    </ReportScaffoldAgent>
+  </agents>
+</AISystem>
