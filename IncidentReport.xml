@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+
+<incident_report>
+    <report_ID></report_ID>
+    <reportSummary></reportSummary>
+    <severity></severity>
+    <timeOfIncident></timeOfIncident>
+    <geolocation></geolocation>
+    <peopleInvolved>
+        <person></person>
+        <person></person>         
+    </peopleInvolved>
+</incident_report>
