@@ -4,7 +4,7 @@
 <!ELEMENT Persons (Informant+, GardaCallTaker+, DispatchMember+, GISCMember+, PAFMember+)>
 <!ELEMENT Informant   (Person.name, Person.age, Person.gender,Informant.callhistory*)>
 <!ATTLIST Informant informantID CDATA #REQUIRED>
-<!ELEMENT GardaCallTaker   (Person.name, Person.age, Person.gender, GardaCallTaker.isActive, GardaCallTaker.isBusy, GardaCallTaker.callhistory*)>
+<!ELEMENT GardaCallTaker   (Person.name, Person.age, Person.gender, GardaCallTaker.isBusy, GardaCallTaker.callhistory*)>
 <!ATTLIST GardaCallTaker GardaCallTakerID CDATA #REQUIRED>
 <!ELEMENT DispatchMember   (Person.name, Person.age, Person.gender, DispatchMember.dispatchHistory*)>
 <!ATTLIST DispatchMember DispatchMemberID CDATA #REQUIRED>
@@ -19,7 +19,6 @@
 <!ELEMENT Person.gender  (#PCDATA)>
 <!ELEMENT Informant.callhistory  (#PCDATA)>
 <!ELEMENT GardaCallTaker.callhistory  (#PCDATA)>
-<!ELEMENT GardaCallTaker.isActive  (#PCDATA)>
 <!ELEMENT GardaCallTaker.isBusy  (#PCDATA)>
 <!ELEMENT DispatchMember.dispatchHistory  (#PCDATA)>
 <!ELEMENT PAFMember.ReviewHistory  (#PCDATA)>
@@ -27,7 +26,7 @@
 
 
 <Persons>
-    <Informant informantID="99999">
+    <Informant informantID="e8d44ddc-4aad-4050-b3d5-ddb21c359886">
         <Person.name>
             <firstname>Oleksiy</firstname>
             <lastname>Tabachyn</lastname>
@@ -35,12 +34,12 @@
         <Person.age>18</Person.age>
         <Person.gender>Male</Person.gender>
 
-        <Informant.callhistory>12345678</Informant.callhistory> 
-        <Informant.callhistory>12345679</Informant.callhistory>
-        <Informant.callhistory>12345680</Informant.callhistory>
+        <Informant.callhistory>4cdbd3f2-51c7-4e58-bcb0-00e43f1f305d</Informant.callhistory> 
+        <Informant.callhistory>63807227-bcca-4f9a-b418-4351810922e5</Informant.callhistory>
+        <Informant.callhistory>0d7bbf4f-3d55-484f-b278-3972d3d45084</Informant.callhistory>
     </Informant>
 
-    <Informant informantID="99998">
+    <Informant informantID="bf6dc8f1-9ec0-47d3-9ead-a0b740a7653f">
         <Person.name>
             <firstname>Elizabeth</firstname>
             <lastname>Swan</lastname>
@@ -48,28 +47,27 @@
         <Person.age>35</Person.age>
         <Person.gender>Female</Person.gender>
 
-        <Informant.callhistory>00000001</Informant.callhistory> 
-        <Informant.callhistory>00000002</Informant.callhistory>
+        <Informant.callhistory>8a0cc6a7-52d4-4f32-aad4-40f74e771b28</Informant.callhistory> 
+        <Informant.callhistory>a25460e0-e26a-491c-8880-e496c51953a5</Informant.callhistory>
 
     </Informant>
 
-    <GardaCallTaker GardaCallTakerID="11111">
+    <GardaCallTaker GardaCallTakerID="bff02d95-edd4-42bb-a2a1-23417d5984ec">
         <Person.name>
             <firstname>Serj</firstname>
             <lastname>Tankian</lastname>
         </Person.name>
         <Person.age>40</Person.age>
         <Person.gender>Male</Person.gender>
-
-        <GardaCallTaker.isActive>Yes</GardaCallTaker.isActive> 
+ 
         <GardaCallTaker.isBusy>No</GardaCallTaker.isBusy>
 
-        <GardaCallTaker.callhistory>00000003</GardaCallTaker.callhistory>
-        <GardaCallTaker.callhistory>12345678</GardaCallTaker.callhistory>
-        <GardaCallTaker.callhistory>90909090</GardaCallTaker.callhistory>
+        <GardaCallTaker.callhistory>ad085f91-ec3c-44bf-80bc-04299275c1b1</GardaCallTaker.callhistory>
+        <GardaCallTaker.callhistory>e56e98df-5b77-4f46-856b-b8a93dca9067</GardaCallTaker.callhistory>
+        <GardaCallTaker.callhistory>8a0c2c15-993c-4737-8c39-3cde3aba9688</GardaCallTaker.callhistory>
     </GardaCallTaker>
 
-    <DispatchMember DispatchMemberID="01234">
+    <DispatchMember DispatchMemberID="f20287cf-21fb-40f6-8d2a-7088d9cb0b60">
         <Person.name>
             <firstname>Michael</firstname>
             <lastname>Jakson</lastname>
@@ -77,12 +75,12 @@
         <Person.age>60</Person.age>
         <Person.gender>Male</Person.gender>
 
-        <DispatchMember.dispatchHistory>89709690</DispatchMember.dispatchHistory> 
-        <DispatchMember.dispatchHistory>34500000</DispatchMember.dispatchHistory>
+        <DispatchMember.dispatchHistory>a0d8009d-88c4-47f8-95a5-079341c42af8</DispatchMember.dispatchHistory> 
+        <DispatchMember.dispatchHistory>bb08f5f3-2834-443a-b216-ce3c4c44eb74</DispatchMember.dispatchHistory>
 
     </DispatchMember>
 
-    <GISCMember GISCMemberID="89700">
+    <GISCMember GISCMemberID="f551d806-a792-4aa0-bec2-059e502b9f17">
         <Person.name>
             <firstname>Emily</firstname>
             <lastname>Armstrong</lastname>
@@ -92,7 +90,7 @@
 
     </GISCMember>
 
-    <PAFMember PAFMemberID="45638">
+    <PAFMember PAFMemberID="dc199bf0-96b8-4875-95ce-0762b5515288">
         <Person.name>
             <firstname>Michael</firstname>
             <lastname>Jakson</lastname>
@@ -100,8 +98,8 @@
         <Person.age>60</Person.age>
         <Person.gender>Male</Person.gender>
 
-        <PAFMember.ReviewHistory>98705080</PAFMember.ReviewHistory> 
-        <PAFMember.ReviewHistory>54637799</PAFMember.ReviewHistory>
+        <PAFMember.ReviewHistory>43945e9c-e151-4bec-87c2-736572c38035</PAFMember.ReviewHistory> 
+        <PAFMember.ReviewHistory>2938517d-98ed-42c5-a631-45ef35400162</PAFMember.ReviewHistory>
 
     </PAFMember>
 
