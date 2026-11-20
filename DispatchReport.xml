@@ -1,10 +1,17 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dispatch_reports [
+    <!ELEMENT dispatch_reports (dispatch_report*)>
+    <!ELEMENT dispatch_report (summary, creationDate, memberID)>
+    <!ATTLIST dispatch_report report_ID ID #REQUIRED>
+    <!ELEMENT summary (#PCDATA)>
+    <!ELEMENT creationDate (#PCDATA)>
+    <!ELEMENT memberID (#PCDATA)>
+]>
 
 <dispatch_reports>
-    <dispatch_report>
-        <report_ID></report_ID>
-        <summary></summary>
-        <creation_date></creation_date>
-        <member_ID></member_ID>
+    <dispatch_report report_ID="d8f2c727-88b4-435c-8610-3f332215a048">
+        <summary>George Washington injured</summary>
+        <creationDate>2021-03-25</creationDate>
+        <memberID>1e74ffd1-0f2f-43ce-bd0a-80157a981e2d</memberID>
     </dispatch_report>
 </dispatch_reports>

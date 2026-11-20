@@ -1,13 +1,23 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE incident_report [
+    <!ELEMENT incident_report (reportSummary, severity, timeOfIncident, geolocation, peopleInvolved)>
+    <!ATTLIST incident_report reportID ID #REQUIRED>
+    <!ELEMENT reportSummary (#PCDATA)>
+    <!ELEMENT severity (#PCDATA)>
+    <!ELEMENT timeOfIncident (#PCDATA)>
+    <!ELEMENT geolocation (#PCDATA)>
+    <!ELEMENT peopleInvolved (person*)>
+    <!ELEMENT person (#PCDATA)>
+]>
 
-<incident_report>
-    <report_ID></report_ID>
-    <reportSummary></reportSummary>
-    <severity></severity>
-    <timeOfIncident></timeOfIncident>
-    <geolocation></geolocation>
+<incident_report reportID="d8f2c727-88b4-435c-8610-3f332215a048">
+
+    <reportSummary>George Washington fought Bill Gates</reportSummary>
+    <severity>High</severity>
+    <timeOfIncident>2021-03-25T10:30:00Z</timeOfIncident>
+    <geolocation>40.7128, -74.0060</geolocation>
     <peopleInvolved>
-        <person></person>
-        <person></person>         
+        <person>George Washington</person>
+        <person>Bill Gates</person>         
     </peopleInvolved>
 </incident_report>
