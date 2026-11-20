@@ -3,15 +3,15 @@
 <!DOCTYPE Persons[
 <!ELEMENT Persons (Informant+, GardaCallTaker+, DispatchMember+, GISCMember+, PAFMember+)>
 <!ELEMENT Informant   (Person.name, Person.age, Person.gender,Informant.callhistory*)>
-<!ATTLIST Informant informantID CDATA #IMPLIED>
+<!ATTLIST Informant informantID CDATA #REQUIRED>
 <!ELEMENT GardaCallTaker   (Person.name, Person.age, Person.gender, GardaCallTaker.isActive, GardaCallTaker.isBusy, GardaCallTaker.callhistory*)>
-<!ATTLIST GardaCallTaker GardaCallTakerID CDATA #IMPLIED>
+<!ATTLIST GardaCallTaker GardaCallTakerID CDATA #REQUIRED>
 <!ELEMENT DispatchMember   (Person.name, Person.age, Person.gender, DispatchMember.dispatchHistory*)>
-<!ATTLIST DispatchMember DispatchMemberID CDATA #IMPLIED>
+<!ATTLIST DispatchMember DispatchMemberID CDATA #REQUIRED>
 <!ELEMENT GISCMember   (Person.name, Person.age, Person.gender)>
-<!ATTLIST GISCMember GISCMemberID CDATA #IMPLIED>
+<!ATTLIST GISCMember GISCMemberID CDATA #REQUIRED>
 <!ELEMENT PAFMember   (Person.name, Person.age, Person.gender,PAFMember.ReviewHistory*)>
-<!ATTLIST PAFMember PAFMemberID CDATA #IMPLIED>
+<!ATTLIST PAFMember PAFMemberID CDATA #REQUIRED>
 <!ELEMENT Person.name   (firstname+, lastname)>
 <!ELEMENT firstname   (#PCDATA)>
 <!ELEMENT lastname   (#PCDATA)>
@@ -35,7 +35,7 @@
         <Person.age>18</Person.age>
         <Person.gender>Male</Person.gender>
 
-        <Informant.callhistory>12345678</Informant.callhistory> <!-- THis is a callID-->
+        <Informant.callhistory>12345678</Informant.callhistory> 
         <Informant.callhistory>12345679</Informant.callhistory>
         <Informant.callhistory>12345680</Informant.callhistory>
     </Informant>
@@ -75,7 +75,7 @@
             <lastname>Jakson</lastname>
         </Person.name>
         <Person.age>60</Person.age>
-        <Person.gender>Male<!-- Possibly something else--></Person.gender>
+        <Person.gender>Male</Person.gender>
 
         <DispatchMember.dispatchHistory>89709690</DispatchMember.dispatchHistory> 
         <DispatchMember.dispatchHistory>34500000</DispatchMember.dispatchHistory>
