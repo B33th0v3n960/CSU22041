@@ -1,23 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE incident_report [
-    <!ELEMENT incident_report (reportSummary, severity, timeOfIncident, geolocation, peopleInvolved)>
-    <!ATTLIST incident_report reportID ID #REQUIRED>
+<!DOCTYPE incidentReport [
+    <!ELEMENT incidentReport (reportSummary, severity, timeOfIncident, geolocation, peopleInvolved)>
+    <!ATTLIST incidentReport reportID CDATA #REQUIRED>
     <!ELEMENT reportSummary (#PCDATA)>
     <!ELEMENT severity (#PCDATA)>
     <!ELEMENT timeOfIncident (#PCDATA)>
-    <!ELEMENT geolocation (#PCDATA)>
-    <!ELEMENT peopleInvolved (person*)>
+    <!ELEMENT geolocation (geoLocation.longtitude,geoLocation.latitude,geoLocation.description)>
+    <!ELEMENT geoLocation.longtitude (#PCDATA)>
+    <!ELEMENT geoLocation.latitude (#PCDATA)>
+    <!ELEMENT geoLocation.description (#PCDATA)>
+    <!ELEMENT peopleInvolved (person*, GardaCallTaker)>
     <!ELEMENT person (#PCDATA)>
+    <!ELEMENT GardaCallTaker (person)>
 ]>
 
-<incident_report reportID="d8f2c727-88b4-435c-8610-3f332215a048">
+<incidentReport reportID="d8f2c727-88b4-435c-8610-3f332215a048">
 
     <reportSummary>George Washington fought Bill Gates</reportSummary>
     <severity>High</severity>
     <timeOfIncident>2021-03-25T10:30:00Z</timeOfIncident>
-    <geolocation>40.7128, -74.0060</geolocation>
+    <geolocation>
+        <geoLocation.longtitude>40.7128</geoLocation.longtitude>
+        <geoLocation.latitude>-74.0060</geoLocation.latitude>
+        <geoLocation.description>New York City</geoLocation.description>
+    </geolocation>
     <peopleInvolved>
         <person>George Washington</person>
-        <person>Bill Gates</person>         
+        <person>Bill Gates</person>        
+        <GardaCallTaker>
+            <person>John Doe</person> 
+        </GardaCallTaker>
     </peopleInvolved>
-</incident_report>
+</incidentReport>
