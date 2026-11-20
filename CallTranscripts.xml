@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CallTranscripts [
+  <!ELEMENT CallTranscripts (CallTranscript*)>
+  <!ELEMENT CallTranscript (emergencyCallId,transcriptText)>
+  <!ATTLIST CallTranscript transcriptId CDATA #REQUIRED>
+  <!ELEMENT emergencyCallId (#PCDATA)>
+  <!ELEMENT transcriptText (#PCDATA)>
+]>
+<CallTranscripts>
+  <CallTranscript transcriptId="304accf4-40f0-4740-9099-438abb99ac09">
+    <emergencyCallId>7011fff3-f0db-4d7a-9492-c6ffea59421c</emergencyCallId>
+    <transcriptText>lorem ipsum</transcriptText>
+  </CallTranscript>
+  <CallTranscript transcriptId="5c6b3fb1-6751-4550-9350-f3452fbe52bc">
+    <emergencyCallId>ffff629d-c481-44a4-962d-06853673ee43</emergencyCallId>
+    <transcriptText>lorem ipsum maybe</transcriptText>
+  </CallTranscript>
+</CallTranscripts>
