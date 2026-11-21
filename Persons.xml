@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Persons [
   <!ELEMENT Persons (Informant+,GardaCallTaker+,DispatchMember+,GISCMember+,PAFMember+)>
-  <!ELEMENT Person.name (firstname, middlename*,lastname?)>
+  <!ELEMENT Person.name (firstname,middlename*,lastname?)>
   <!ELEMENT firstname (#PCDATA)>
   <!ELEMENT middlename (#PCDATA)>
   <!ELEMENT lastname (#PCDATA)>
