@@ -16,7 +16,7 @@
   <EmergencyCall callId="7011fff3-f0db-4d7a-9492-c6ffea59421c">
     <incidentReportId>b175ba75-7771-4330-842c-98346915a711</incidentReportId>
     <callRecordingId>d37f800c-5f24-4e35-b593-e47d6403b08d</callRecordingId>
-    <initiationTime>2021-03-25 10:00:00</initiationTime>
+    <initiationTime>2021-03-25T10:30:00Z</initiationTime>
     <callDurationMinutes>5</callDurationMinutes>
     <geoLocation>
       <longtitude>0.0</longtitude>
@@ -27,7 +27,7 @@
   <EmergencyCall callId="ffff629d-c481-44a4-962d-06853673ee43">
     <incidentReportId>d5ab9e77-94b8-4e77-9fbe-2266be30604b</incidentReportId>
     <callRecordingId>824bb222-884f-4e07-af34-3ae534236eaa</callRecordingId>
-    <initiationTime>2026-11-18 11:20</initiationTime>
+    <initiationTime>2021-03-25T10:30:00Z</initiationTime>
     <callDurationMinutes>10</callDurationMinutes>
     <geoLocation>
       <longtitude>0.0</longtitude>
