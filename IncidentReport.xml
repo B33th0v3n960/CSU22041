@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE incidentReport [
-    <!ELEMENT incidentReport (reportSummary, severity, timeOfIncident, geolocation, peopleInvolved)>
-    <!ATTLIST incidentReport reportID CDATA #REQUIRED>
-    <!ELEMENT reportSummary (#PCDATA)>
-    <!ELEMENT severity (#PCDATA)>
-    <!ELEMENT timeOfIncident (#PCDATA)>
-    <!ELEMENT geolocation (geoLocation.longtitude,geoLocation.latitude,geoLocation.description)>
-    <!ELEMENT geoLocation.longtitude (#PCDATA)>
-    <!ELEMENT geoLocation.latitude (#PCDATA)>
-    <!ELEMENT geoLocation.description (#PCDATA)>
-    <!ELEMENT peopleInvolved (person*, GardaCallTaker)>
-    <!ELEMENT person (#PCDATA)>
-    <!ELEMENT GardaCallTaker (person)>
+  <!ELEMENT incidentReport (reportSummary,severity,timeOfIncident,geolocation,peopleInvolved)>
+  <!ATTLIST incidentReport reportID CDATA #REQUIRED>
+  <!ELEMENT reportSummary (#PCDATA)>
+  <!ELEMENT severity (#PCDATA)>
+  <!ELEMENT timeOfIncident (#PCDATA)>
+  <!ELEMENT geolocation (longtitude,latitude,description)>
+  <!ELEMENT longtitude (#PCDATA)>
+  <!ELEMENT latitude (#PCDATA)>
+  <!ELEMENT description (#PCDATA)>
+  <!ELEMENT peopleInvolved (person*,GardaCallTaker)>
+  <!ELEMENT person (#PCDATA)>
+  <!ELEMENT GardaCallTaker (person,gardaCallTakerId)>
+  <!ELEMENT gardaCallTakerId (#PCDATA)>
 ]>
-
 <incidentReport reportID="d8f2c727-88b4-435c-8610-3f332215a048">
-
-    <reportSummary>George Washington fought Bill Gates</reportSummary>
-    <severity>High</severity>
-    <timeOfIncident>2021-03-25T10:30:00Z</timeOfIncident>
-    <geolocation>
-        <geoLocation.longtitude>40.7128</geoLocation.longtitude>
-        <geoLocation.latitude>-74.0060</geoLocation.latitude>
-        <geoLocation.description>New York City</geoLocation.description>
-    </geolocation>
-    <peopleInvolved>
-        <person>George Washington</person>
-        <person>Bill Gates</person>        
-        <GardaCallTaker>
-            <person>John Doe</person> 
-        </GardaCallTaker>
-    </peopleInvolved>
+  <reportSummary>George Washington fought Bill Gates</reportSummary>
+  <severity>High</severity>
+  <timeOfIncident>2021-03-25T10:30:00Z</timeOfIncident>
+  <geolocation>
+    <longtitude>40.7128</longtitude>
+    <latitude>-74.0060</latitude>
+    <description>New York City</description>
+  </geolocation>
+  <peopleInvolved>
+    <person>George Washington</person>
+    <person>Bill Gates</person>
+    <GardaCallTaker>
+      <person>Serj Tankian</person>
+      <gardaCallTakerId>bff02d95-edd4-42bb-a2a1-23417d5984ec</gardaCallTakerId>
+    </GardaCallTaker>
+  </peopleInvolved>
 </incidentReport>
