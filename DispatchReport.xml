@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE dispatchReports [
-    <!ELEMENT dispatchReports (dispatchReport*)>
-    <!ELEMENT dispatchReport (AIScaffoldInfoID, infoCompletion, memberID)>
-    <!ATTLIST dispatchReport reportID ID #REQUIRED>
-    <!ELEMENT AIScaffoldInfoID (#PCDATA)>
-    <!ELEMENT infoCompletion (#PCDATA)>
-    <!ELEMENT memberID (#PCDATA)>
+  <!ELEMENT dispatchReports (dispatchReport*)>
+  <!ELEMENT dispatchReport (AIScaffoldInfoID,GISCMemberId,infoCompletion)>
+  <!ATTLIST dispatchReport reportID ID #REQUIRED>
+  <!ELEMENT AIScaffoldInfoID (#PCDATA)>
+  <!ELEMENT infoCompletion (#PCDATA)>
+  <!ELEMENT GISCMemberId (#PCDATA)>
 ]>
-
 <dispatchReports>
-    <dispatchReport reportID="f22cc6c2-cdc6-4ee7-9fb3-5da5905f6600">
-        <AIScaffoldInfoID>d8f2c727-88b4-435c-8610-3f332215a048</AIScaffoldInfoID>
-        <infoCompletion>Joe Biden was also involved</infoCompletion>
-        <memberID>1e74ffd1-0f2f-43ce-bd0a-80157a981e2d</memberID>
-    </dispatchReport>
+  <dispatchReport reportID="f22cc6c2-cdc6-4ee7-9fb3-5da5905f6600">
+    <AIScaffoldInfoID>d8f2c727-88b4-435c-8610-3f332215a048</AIScaffoldInfoID>
+    <GISCMemberId>1e74ffd1-0f2f-43ce-bd0a-80157a981e2d</GISCMemberId>
+    <!-- what is infoCompletion? -->
+    <infoCompletion>Joe Biden was also involved</infoCompletion>
+  </dispatchReport>
 </dispatchReports>
