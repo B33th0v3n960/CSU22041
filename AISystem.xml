@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE AISystem [
+  <!ELEMENT AISystem (activeAgentCount, systemHealth, agents)>
+  <!ELEMENT activeAgentCount (#PCDATA)>
+  <!ELEMENT systemHealth (#PCDATA)>
+  <!ELEMENT agents (TranscribeAgent | ReportScaffoldAgent)*>
+  <!ELEMENT TranscribeAgent (permissions, agentHealth)>
+  <!ATTLIST TranscribeAgent agentId ID #REQUIRED>
+  <!ELEMENT ReportScaffoldAgent (permissions, agentHealth)>
+  <!ATTLIST ReportScaffoldAgent agentId ID #REQUIRED>
+  <!ELEMENT permissions (#PCDATA)>
+  <!ELEMENT agentHealth (#PCDATA)>
+]>
+<AISystem>
+  <activeAgentCount>3</activeAgentCount>
+  <systemHealth>Healthy</systemHealth>
+  <agents>
+    <TranscribeAgent agentId="TA001">
+      <permissions>Transcribe</permissions>
+      <agentHealth>Healthy</agentHealth>
+    </TranscribeAgent>
+    <TranscribeAgent agentId="TA002">
+      <permissions>Transcribe</permissions>
+      <agentHealth>Busy</agentHealth>
+    </TranscribeAgent>
+    <ReportScaffoldAgent agentId="RSA001">
+      <permissions>GenerateScaffold</permissions>
+      <agentHealth>Healthy</agentHealth>
+    </ReportScaffoldAgent>
+  </agents>
+</AISystem>
