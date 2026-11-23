@@ -10,23 +10,23 @@
   <!ELEMENT callHistory (callId*)>
   <!ELEMENT callId (#PCDATA)>
   <!ELEMENT Informant (Person.name,Person.age,Person.gender,callHistory*)>
-  <!ATTLIST Informant informantId CDATA #REQUIRED>
+  <!ATTLIST Informant id CDATA #REQUIRED>
   <!ELEMENT GardaCallTaker (Person.name,Person.age,Person.gender,isBusy,callHistory*)>
-  <!ATTLIST GardaCallTaker GardaCallTakerId CDATA #REQUIRED>
+  <!ATTLIST GardaCallTaker id CDATA #REQUIRED>
   <!ELEMENT isBusy (#PCDATA)>
   <!ELEMENT DispatchMember (Person.name,Person.age,Person.gender,dispatchHistory*)>
-  <!ATTLIST DispatchMember DispatchMemberId CDATA #REQUIRED>
+  <!ATTLIST DispatchMember id CDATA #REQUIRED>
   <!ELEMENT dispatchHistory (dispatchReportId*)>
   <!ELEMENT dispatchReportId (#PCDATA)>
   <!ELEMENT GISCMember (Person.name,Person.age,Person.gender)>
-  <!ATTLIST GISCMember GISCMemberId CDATA #REQUIRED>
+  <!ATTLIST GISCMember id CDATA #REQUIRED>
   <!ELEMENT PAFMember (Person.name,Person.age,Person.gender,reviewHistory*)>
-  <!ATTLIST PAFMember PAFMemberId CDATA #REQUIRED>
+  <!ATTLIST PAFMember id CDATA #REQUIRED>
   <!ELEMENT reviewHistory (incidentReportId*)>
   <!ELEMENT incidentReportId (#PCDATA)>
 ]>
 <Persons>
-  <Informant informantId="e8d44ddc-4aad-4050-b3d5-ddb21c359886">
+  <Informant id="e8d44ddc-4aad-4050-b3d5-ddb21c359886">
     <Person.name>
       <firstname>Oleksiy</firstname>
       <lastname>Tabachyn</lastname>
@@ -39,7 +39,7 @@
       <callId>82561c6c-af91-47ca-97aa-e9d4c66d9af3</callId>
     </callHistory>
   </Informant>
-  <Informant informantId="bf6dc8f1-9ec0-47d3-9ead-a0b740a7653f">
+  <Informant id="bf6dc8f1-9ec0-47d3-9ead-a0b740a7653f">
     <Person.name>
       <firstname>Elizabeth</firstname>
       <lastname>Swan</lastname>
@@ -50,7 +50,7 @@
       <callId>8c779bd0-8bc9-4c22-80a2-8a105e33ccd8</callId>
     </callHistory>
   </Informant>
-  <GardaCallTaker GardaCallTakerId="bff02d95-edd4-42bb-a2a1-23417d5984ec">
+  <GardaCallTaker id="bff02d95-edd4-42bb-a2a1-23417d5984ec">
     <Person.name>
       <firstname>Serj</firstname>
       <lastname>Tankian</lastname>
@@ -64,7 +64,7 @@
       <callId>82561c6c-af91-47ca-97aa-e9d4c66d9af3</callId>
     </callHistory>
   </GardaCallTaker>
-  <DispatchMember DispatchMemberId="f20287cf-21fb-40f6-8d2a-7088d9cb0b60">
+  <DispatchMember id="f20287cf-21fb-40f6-8d2a-7088d9cb0b60">
     <Person.name>
       <firstname>Michael</firstname>
       <lastname>Jakson</lastname>
@@ -77,7 +77,7 @@
       <dispatchReportId>a0d8009d-88c4-47f8-95a5-079341c42af8</dispatchReportId>
     </dispatchHistory>
   </DispatchMember>
-  <GISCMember GISCMemberId="f551d806-a792-4aa0-bec2-059e502b9f17">
+  <GISCMember id="f551d806-a792-4aa0-bec2-059e502b9f17">
     <Person.name>
       <firstname>Emily</firstname>
       <lastname>Armstrong</lastname>
@@ -85,7 +85,7 @@
     <Person.age>30</Person.age>
     <Person.gender>Female</Person.gender>
   </GISCMember>
-  <PAFMember PAFMemberId="dc199bf0-96b8-4875-95ce-0762b5515288">
+  <PAFMember id="dc199bf0-96b8-4875-95ce-0762b5515288">
     <Person.name>
       <firstname>Michael</firstname>
       <lastname>Jakson</lastname>

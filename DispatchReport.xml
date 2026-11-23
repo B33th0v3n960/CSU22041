@@ -2,13 +2,13 @@
 <!DOCTYPE dispatchReports [
   <!ELEMENT dispatchReports (dispatchReport*)>
   <!ELEMENT dispatchReport (AIScaffoldId,GISCMemberId,additionalInfo)>
-  <!ATTLIST dispatchReport reportID ID #REQUIRED>
+  <!ATTLIST dispatchReport id CDATA #REQUIRED>
   <!ELEMENT AIScaffoldId (#PCDATA)>
   <!ELEMENT additionalInfo (#PCDATA)>
   <!ELEMENT GISCMemberId (#PCDATA)>
 ]>
 <dispatchReports>
-  <dispatchReport reportID="f22cc6c2-cdc6-4ee7-9fb3-5da5905f6600">
+  <dispatchReport id="0d5d1480-2b62-4cb7-ab68-315b6a9acc39">
     <AIScaffoldId>d8f2c727-88b4-435c-8610-3f332215a048</AIScaffoldId>
     <GISCMemberId>f551d806-a792-4aa0-bec2-059e502b9f17</GISCMemberId>
     <additionalInfo>Joe Biden was also involved</additionalInfo>
