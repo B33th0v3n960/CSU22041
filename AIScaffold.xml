@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE AIScaffold [
-    <!ELEMENT AIScaffold (referenceTranscriptID, summary, creationDate, missingData)>
-    <!ATTLIST AIScaffold report_ID ID #REQUIRED>
-    <!ELEMENT referenceTranscriptID (#PCDATA)>
-    <!ELEMENT summary (#PCDATA)>
-    <!ELEMENT creationDate (#PCDATA)>
-    <!ELEMENT missingData (#PCDATA)>
+<!DOCTYPE AIScaffolds [
+  <!ELEMENT AIScaffolds (AIScaffold*)>
+  <!ELEMENT AIScaffold (transcriptId,content,creationDate,missingData)>
+  <!ATTLIST AIScaffold report_ID ID #REQUIRED>
+  <!ELEMENT transcriptId (#PCDATA)>
+  <!ELEMENT content (#PCDATA)>
+  <!ELEMENT creationDate (#PCDATA)>
+  <!ELEMENT missingData (#PCDATA)>
 ]>
-<AIScaffold report_ID="d8f2c727-88b4-435c-8610-3f332215a048">
-    <referenceTranscriptID>304accf4-40f0-4740-9099-438abb99ac09</referenceTranscriptID>
-    <summary>George Washington injured</summary>
-    <creationDate>2021-03-25</creationDate>
+<AIScaffolds>
+  <AIScaffold report_ID="d8f2c727-88b4-435c-8610-3f332215a048">
+    <transcriptId>2e41ab99-172d-4481-855d-3fc27559da21</transcriptId>
+    <content>George Washington injured</content>
+    <creationDate>2026-11-23T16:15:39Z</creationDate>
     <missingData>Some data is missing</missingData>
-</AIScaffold>
+  </AIScaffold>
+</AIScaffolds>
