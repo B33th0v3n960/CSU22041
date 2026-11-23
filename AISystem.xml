@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE AISystem [
-  <!ELEMENT AISystem (activeAgentCount, systemHealth, agents)>
+  <!ELEMENT AISystem (activeAgentCount,systemHealth,agents)>
   <!ELEMENT activeAgentCount (#PCDATA)>
   <!ELEMENT systemHealth (#PCDATA)>
-  <!ELEMENT agents (TranscribeAgent | ReportScaffoldAgent)*>
-  <!ELEMENT TranscribeAgent (permissions, agentHealth)>
-  <!ATTLIST TranscribeAgent agentId ID #REQUIRED>
-  <!ELEMENT ReportScaffoldAgent (permissions, agentHealth)>
-  <!ATTLIST ReportScaffoldAgent agentId ID #REQUIRED>
+  <!ELEMENT agents (TranscribeAgent|ReportScaffoldAgent)*>
+  <!ELEMENT TranscribeAgent (permissions,agentHealth)>
+  <!ATTLIST TranscribeAgent id CDATA #REQUIRED>
+  <!ELEMENT ReportScaffoldAgent (permissions,agentHealth)>
+  <!ATTLIST ReportScaffoldAgent id CDATA #REQUIRED>
   <!ELEMENT permissions (#PCDATA)>
   <!ELEMENT agentHealth (#PCDATA)>
 ]>
@@ -15,15 +15,15 @@
   <activeAgentCount>3</activeAgentCount>
   <systemHealth>Healthy</systemHealth>
   <agents>
-    <TranscribeAgent agentId="TA001">
+    <TranscribeAgent id="3c3fac00-1c73-46dc-9aa1-733a9f348af6">
       <permissions>Transcribe</permissions>
       <agentHealth>Healthy</agentHealth>
     </TranscribeAgent>
-    <TranscribeAgent agentId="TA002">
+    <TranscribeAgent id="4e0ed5b2-b8e1-4eb2-bbb8-26a0077194fb">
       <permissions>Transcribe</permissions>
       <agentHealth>Busy</agentHealth>
     </TranscribeAgent>
-    <ReportScaffoldAgent agentId="RSA001">
+    <ReportScaffoldAgent id="c99bd8d8-c8ac-4cab-9368-24b48a4ba220">
       <permissions>GenerateScaffold</permissions>
       <agentHealth>Healthy</agentHealth>
     </ReportScaffoldAgent>

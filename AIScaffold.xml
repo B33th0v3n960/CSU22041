@@ -2,14 +2,14 @@
 <!DOCTYPE AIScaffolds [
   <!ELEMENT AIScaffolds (AIScaffold*)>
   <!ELEMENT AIScaffold (transcriptId,content,creationDate,missingData)>
-  <!ATTLIST AIScaffold report_ID ID #REQUIRED>
+  <!ATTLIST AIScaffold id ID #REQUIRED>
   <!ELEMENT transcriptId (#PCDATA)>
   <!ELEMENT content (#PCDATA)>
   <!ELEMENT creationDate (#PCDATA)>
   <!ELEMENT missingData (#PCDATA)>
 ]>
 <AIScaffolds>
-  <AIScaffold report_ID="d8f2c727-88b4-435c-8610-3f332215a048">
+  <AIScaffold id="d8f2c727-88b4-435c-8610-3f332215a048">
     <transcriptId>2e41ab99-172d-4481-855d-3fc27559da21</transcriptId>
     <content>George Washington injured</content>
     <creationDate>2026-11-23T16:15:39Z</creationDate>
