@@ -8,6 +8,7 @@ declare function local:getCalls($incidentReport as element(incidentReport)) {
 for $incidentReport in doc("IncidentReport.xml")/incidentReports/incidentReport
 where contains(string($incidentReport/timeOfIncident),"2026-11-23")
 return 
-<Emergency_Calls_related_to_incident>
+<emergencyCallsRelatedToIncident>
+  {$incidentReport/@id}
   {local:getCalls($incidentReport)}
-</Emergency_Calls_related_to_incident>
+</emergencyCallsRelatedToIncident>
