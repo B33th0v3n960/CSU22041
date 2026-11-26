@@ -1,27 +1,27 @@
 declare function local:getCalls($incidentReport as element(incidentReport)) {
-  let $reportId := string($incidentReport/@reportID)
+  let $reportId := string($incidentReport/@id)
   for $call in doc("EmergencyCalls.xml")/EmergencyCalls/EmergencyCall
-  where $call/incidentRecordId = $reportId
+  where $call/incidentReportId = $reportId
   return $call
 };
 
 declare function local:getInformant($incidentReport as element(incidentReport)) {
-  let $callID := string(local:getCalls($incidentReport)/@callId)
-  for $informant in doc("Persons.xml")/Persons/Informant 
-  where $informant/Informant.callhistory = $callID
+  let $callIDs := local:getCalls($incidentReport)/@id
+  for $informant in doc("Persons.xml")/Persons/Informant
+  where $informant/callHistory/callId = $callIDs
   return <informant>
-    {$informant/@informantID}
+    {$informant/@id}
     {$informant/Person.name/firstname}
     {$informant/Person.name/lastname}
     </informant>
 };
 
 declare function local:getGardaCallTaker($incidentReport as element(incidentReport)) {
-  let $callID := string(local:getCalls($incidentReport)/@callId)
-  for $GardaCallTaker in doc("Persons.xml")/Persons/GardaCallTaker 
-  where $GardaCallTaker/GardaCallTaker.callhistory = $callID
+  let $callIDs := local:getCalls($incidentReport)/@id
+  for $GardaCallTaker in doc("Persons.xml")/Persons/GardaCallTaker
+  where $GardaCallTaker/callHistory/callId = $callIDs
   return <GardaCallTaker>
-    {$GardaCallTaker/@GardaCallTakerID}
+    {$GardaCallTaker/@id}
     {$GardaCallTaker/Person.name/firstname}
     {$GardaCallTaker/Person.name/lastname}
     </GardaCallTaker>
@@ -29,13 +29,15 @@ declare function local:getGardaCallTaker($incidentReport as element(incidentRepo
 
 
 
-for $incidentReport in doc("IncidentReport.xml")/incidentReport
-where contains(string($incidentReport/timeOfIncident),"2021-03-25")
+for $incidentReport in doc("IncidentReport.xml")/incidentReports/incidentReport
+where contains(string($incidentReport/timeOfIncident),"2026-11-23")
 return 
-<peopleinvolved>
-  {local:getInformant($incidentReport)}
-  {local:getGardaCallTaker($incidentReport)}
-  <Other_people>
-    {$incidentReport/peopleInvolved/person}
-  </Other_people>
-</peopleinvolved>
+<peopleInvolvedComparison>
+  <peopleInvolvedCalls>
+    {local:getInformant($incidentReport)}
+    {local:getGardaCallTaker($incidentReport)}
+  </peopleInvolvedCalls>
+  <peopleInvolvedReport>
+    {$incidentReport/peopleInvolved/*}
+  </peopleInvolvedReport>
+</peopleInvolvedComparison>

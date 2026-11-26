@@ -1,0 +1,13 @@
+Query1: This query returns reports of all the incidents that hapened on 1 particular day. 
+    This query is related to use cases of auditing and editing reports by PAF members.
+    The idea behind is that PAF members can retrieve reports day by day and in this way edit them.
+
+Query2: Main function of this query is to demonstrate how can we return all emergency calls related to one report, 
+    in main body we call this function on reports of all the incidents that hapened on 1 particular day. 
+    This query is related to use cases of auditing and editing reports by PAF members.
+    The idea behind is that PAF members can retrieve emergency calls related to particular eport and audit it.
+
+Query3: This query defines 3 functions(1 from previous query) that are called with 1 particular report and uses them to retrieve information about people involved directly from emergency call, 
+    in main body we call those functions  and structure them in such way so that we can compare people involved that we got from our functions and those that are in the report. 
+    This query is related to use cases of auditing and editing reports by PAF members.
+    The idea behind is that PAF members can retrieve list of people involved related to particular report from different sources, then compare and audit it.

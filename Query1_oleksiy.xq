@@ -1,4 +1,4 @@
-for $incidentReport in doc("IncidentReport.xml")/incidentReport
-where contains(string($incidentReport/timeOfIncident),"2021-03-25")
+for $incidentReport in doc("IncidentReport.xml")/incidentReports/incidentReport
+where contains(string($incidentReport/timeOfIncident),"2026-11-23")
 return $incidentReport
 
