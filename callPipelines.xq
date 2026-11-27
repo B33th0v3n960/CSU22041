@@ -1,4 +1,5 @@
-declare variable $callId as xs:string external;
+(: declare variable $callId as xs:string external; :)
+let $callId := "7011fff3-f0db-4d7a-9492-c6ffea59421c" return
 <callPipelines>
 {
     for $call in doc("EmergencyCalls.xml")//EmergencyCall,
