@@ -1,4 +1,4 @@
-let $duartions := doc("EmergencyCalls.xml")//EmergencyCall/callDurationMinutes
+let $duartions := doc("../EmergencyCalls.xml")//EmergencyCall/callDurationMinutes
     return 
     <callInfoMinutes>
         <minDurationMinutes>{min($duartions)}</minDurationMinutes>
