@@ -1,4 +1,5 @@
 # Naming Conventions
+- File are named in Upper CamelCase
 - Upper CamelCase for class names
 - Lower CamelCase for properties
 - Dot notation reserved for inheritance

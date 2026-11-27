@@ -17,7 +17,7 @@
     <incidentReportId>d8f2c727-88b4-435c-8610-3f332215a048</incidentReportId>
     <callTranscriptId>2e41ab99-172d-4481-855d-3fc27559da21</callTranscriptId>
     <initiationTime>2026-11-23T15:15:39Z</initiationTime>
-    <callDurationMinutes>5</callDurationMinutes>
+    <callDurationMinutes>10</callDurationMinutes>
     <geoLocation>
       <longtitude>53.33306</longtitude>
       <latitude>-6.24889</latitude>
@@ -39,7 +39,7 @@
     <incidentReportId>7e3a78c6-e758-4450-9fb9-af20ab1b4d33</incidentReportId>
     <callTranscriptId>a85d83c1-2917-4f7f-862d-29f5212031bd</callTranscriptId>
     <initiationTime>2024-03-25T10:30:00Z</initiationTime>
-    <callDurationMinutes>5</callDurationMinutes>
+    <callDurationMinutes>1</callDurationMinutes>
     <geoLocation>
       <longtitude>53.33306</longtitude>
       <latitude>-6.24889</latitude>
@@ -50,7 +50,7 @@
     <incidentReportId>0f4560bd-4249-4216-8d98-f8a8deacfa36</incidentReportId>
     <callTranscriptId>d24ecf89-aba9-406f-9e29-d2cc8d13295f</callTranscriptId>
     <initiationTime>2022-03-25T10:30:00Z</initiationTime>
-    <callDurationMinutes>5</callDurationMinutes>
+    <callDurationMinutes>20</callDurationMinutes>
     <geoLocation>
       <longtitude>53.33306</longtitude>
       <latitude>-6.24889</latitude>

@@ -1,5 +1,5 @@
 (: Summarise the AI system and its agents. :)
-let $system := doc("AISystem.xml")/AISystem
+let $system := doc("../AISystem.xml")/AISystem
 let $agents := $system/agents/*
 return
   <AIAgentSummary>

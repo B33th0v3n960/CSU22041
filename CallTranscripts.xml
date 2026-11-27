@@ -9,18 +9,34 @@
 <CallTranscripts>
   <CallTranscript id="2e41ab99-172d-4481-855d-3fc27559da21">
     <emergencyCallId>7011fff3-f0db-4d7a-9492-c6ffea59421c</emergencyCallId>
-    <transcriptText>Help! Old George is mushing up Billy the Goat.</transcriptText>
+    <transcriptText>
+        Informant: Help! Old George is mushing up Billy the Goat.
+        Calltaker: George Washington is fighting Bill Gates?
+        Informant: Yes, and Bill Gate does not stand a chance.
+    </transcriptText>
   </CallTranscript>
   <CallTranscript id="41e351d5-a29d-464b-abf2-3fb41bee4008">
     <emergencyCallId>ffff629d-c481-44a4-962d-06853673ee43</emergencyCallId>
-    <transcriptText>lorem ipsum maybe</transcriptText>
+    <transcriptText>
+        Informant: There are two men shouting at each other on Henry Street, it's getting heated.
+        Calltaker: Can you describe them?
+        Informant: One looks like George Washington, the other is wearing a Microsoft lanyard.
+    </transcriptText>
   </CallTranscript>
   <CallTranscript id="a85d83c1-2917-4f7f-862d-29f5212031bd">
     <emergencyCallId>7011fff3-f0db-4d7a-9492-c6ffea59421c</emergencyCallId>
-    <transcriptText>lorem ipsum</transcriptText>
+    <transcriptText>
+        Informant: Someone just grabbed my trash bag and ran off through Merrion Square!
+        Calltaker: Are you hurt?
+        Informant: No, but I want my bag back.
+    </transcriptText>
   </CallTranscript>
   <CallTranscript id="d24ecf89-aba9-406f-9e29-d2cc8d13295f">
     <emergencyCallId>ffff629d-c481-44a4-962d-06853673ee43</emergencyCallId>
-    <transcriptText>lorem ipsum maybe</transcriptText>
+    <transcriptText>
+        Informant: My dog was just stung by a bee in Merrion Square and his face is swelling.
+        Calltaker: Is the dog breathing normally?
+        Informant: Yes, but he looks very upset.
+    </transcriptText>
   </CallTranscript>
 </CallTranscripts>
