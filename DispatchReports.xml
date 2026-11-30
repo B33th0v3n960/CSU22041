@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE DispatchReports [
   <!ELEMENT DispatchReports (DispatchReport*)>
-  <!ELEMENT DispatchReport (AIScaffoldId,GISCMemberId,additionalInfo)>
+  <!ELEMENT DispatchReport (content, gardaId, creationDate)>
   <!ATTLIST DispatchReport id CDATA #REQUIRED>
-  <!ELEMENT AIScaffoldId (#PCDATA)>
-  <!ELEMENT additionalInfo (#PCDATA)>
-  <!ELEMENT GISCMemberId (#PCDATA)>
+  <!ELEMENT content (#PCDATA)>
+  <!ELEMENT gardaId (#PCDATA)>
+  <!ELEMENT creationDate (#PCDATA)>
 ]>
 <DispatchReports>
   <DispatchReport id="0d5d1480-2b62-4cb7-ab68-315b6a9acc39">
-    <AIScaffoldId>d8f2c727-88b4-435c-8610-3f332215a048</AIScaffoldId>
-    <GISCMemberId>f551d806-a792-4aa0-bec2-059e502b9f17</GISCMemberId>
-    <additionalInfo>Joe Biden was also involved</additionalInfo>
+    <content>Joe Biden was involved in an altercation with Willy Wonka</content>
+    <gardaId>f551d806-a792-4aa0-bec2-059e502b9f17</gardaId>
+    <creationDate>2026-11-23T15:15:39Z</creationDate>
   </DispatchReport>
 </DispatchReports>

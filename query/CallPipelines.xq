@@ -1,22 +1,23 @@
 (: declare variable $callId as xs:string external; :)
-let $callId := "7011fff3-f0db-4d7a-9492-c6ffea59421c" return
+let $callId := "8c779bd0-8bc9-4c22-80a2-8a105e33ccd8" return
 <callPipelines>
 {
     for $call in doc("../EmergencyCalls.xml")//EmergencyCall,
         $rt in doc("../CallTranscripts.xml")//CallTranscript,
         $ai in doc("../AIScaffolds.xml")//AIScaffold,
-        $dr in doc("../DispatchReports.xml")//DispatchReport
+        $ir in doc("../IncidentReport.xml")//incidentReport
         
     where $call/@id = $callId
       and $rt/emergencyCallId = $call/@id
       and $ai/transcriptId = $rt/@id
-      and $dr/AIScaffoldId = $ai/@id
+      and $ir/AIScaffoldId = $ai/@id
 
     return
     <callPipeline>
         <emergencyCallId>{string($call/@id)}</emergencyCallId>
         {$rt/transcriptText}
         {$ai/missingData}
+        {$ir/reportSummary}
     </callPipeline>
 }
 </callPipelines>
