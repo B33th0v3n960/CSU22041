@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE incidentReports [
-  <!ELEMENT incidentReports (incidentReport*)>
-  <!ELEMENT incidentReport (AIScaffoldId, reportSummary,severity,timeOfIncident,geolocation,peopleInvolved)>
-  <!ATTLIST incidentReport id CDATA #REQUIRED>
+<!DOCTYPE IncidentReports [
+  <!ELEMENT IncidentReports (IncidentReport*)>
+  <!ELEMENT IncidentReport (AIScaffoldId, content,severity,timeOfIncident,geolocation,peopleInvolved)>
+  <!ATTLIST IncidentReport id CDATA #REQUIRED>
   <!ELEMENT AIScaffoldId (#PCDATA)>
-  <!ELEMENT reportSummary (#PCDATA)>
+  <!ELEMENT content (#PCDATA)>
   <!ELEMENT severity (#PCDATA)>
   <!ELEMENT timeOfIncident (#PCDATA)>
   <!ELEMENT geolocation (longtitude,latitude,description)>
   <!ELEMENT longtitude (#PCDATA)>
   <!ELEMENT latitude (#PCDATA)>
   <!ELEMENT description (#PCDATA)>
-  <!ELEMENT peopleInvolved (person*,GardaCallTaker)>
+  <!ELEMENT peopleInvolved (person*,gardaCallTaker)>
   <!ELEMENT person (#PCDATA)>
-  <!ELEMENT GardaCallTaker (person,gardaCallTakerId)>
+  <!ELEMENT gardaCallTaker (person,gardaCallTakerId)>
   <!ELEMENT gardaCallTakerId (#PCDATA)>
 ]>
-<incidentReports>
-  <incidentReport id="d8f2c727-88b4-435c-8610-3f332215a048">
+<IncidentReports>
+  <IncidentReport id="d8f2c727-88b4-435c-8610-3f332215a048">
     <AIScaffoldId>c6aa8355-0b39-4c2b-9b90-963c292bc879</AIScaffoldId>
-    <reportSummary>George Washington fought Bill Gates</reportSummary>
+    <content>George Washington fought Bill Gates</content>
     <severity>High</severity>
     <timeOfIncident>2026-11-23T15:15:39Z</timeOfIncident>
     <geolocation>
@@ -30,15 +30,15 @@
     <peopleInvolved>
       <person>George Washington</person>
       <person>Bill Gates</person>
-      <GardaCallTaker>
+      <gardaCallTaker>
         <person>Serj Tankian</person>
         <gardaCallTakerId>bff02d95-edd4-42bb-a2a1-23417d5984ec</gardaCallTakerId>
-      </GardaCallTaker>
+      </gardaCallTaker>
     </peopleInvolved>
-  </incidentReport>
-  <incidentReport id="0f4560bd-4249-4216-8d98-f8a8deacfa36">
-    <AIScaffoldId>d8f2c727-88b4-435c-8610-3f332215a048</AIScaffoldId>
-    <reportSummary>Oleksiy's dog got bitten by a bee.</reportSummary>
+  </IncidentReport>
+  <IncidentReport id="0f4560bd-4249-4216-8d98-f8a8deacfa36">
+    <AIScaffoldId>0f4560bd-4249-4216-8d98-f8a8deacfa36</AIScaffoldId>
+    <content>Oleksiy's dog got bitten by a bee.</content>
     <severity>Medium</severity>
     <timeOfIncident>2022-03-25T10:30:00Z</timeOfIncident>
     <geolocation>
@@ -49,15 +49,15 @@
     <peopleInvolved>
       <person>Oleskiy Tabachyn</person>
       <person>Mr. Bee</person>
-      <GardaCallTaker>
+      <gardaCallTaker>
         <person>Serj Tankian</person>
         <gardaCallTakerId>bff02d95-edd4-42bb-a2a1-23417d5984ec</gardaCallTakerId>
-      </GardaCallTaker>
+      </gardaCallTaker>
     </peopleInvolved>
-  </incidentReport>
-  <incidentReport id="7e3a78c6-e758-4450-9fb9-af20ab1b4d33">
-    <AIScaffoldId>d8f2c727-88b4-435c-8610-3f332215a048</AIScaffoldId> 
-    <reportSummary>A thief ran away with Oleksiy trash bag.</reportSummary>
+  </IncidentReport>
+  <IncidentReport id="7e3a78c6-e758-4450-9fb9-af20ab1b4d33">
+    <AIScaffoldId>7e3a78c6-e758-4450-9fb9-af20ab1b4d33</AIScaffoldId>
+    <content>A thief ran away with Oleksiy trash bag.</content>
     <severity>High</severity>
     <timeOfIncident>2024-03-25T10:30:00Z</timeOfIncident>
     <geolocation>
@@ -67,10 +67,10 @@
     </geolocation>
     <peopleInvolved>
       <person>Oleskiy Tabachyn</person>
-      <GardaCallTaker>
+      <gardaCallTaker>
         <person>Serj Tankian</person>
         <gardaCallTakerId>bff02d95-edd4-42bb-a2a1-23417d5984ec</gardaCallTakerId>
-      </GardaCallTaker>
+      </gardaCallTaker>
     </peopleInvolved>
-  </incidentReport>
-</incidentReports>
+  </IncidentReport>
+</IncidentReports>

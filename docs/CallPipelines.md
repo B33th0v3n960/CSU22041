@@ -8,7 +8,7 @@ The purpose of this query is do in order to make a call pipeline breakdown from
 - `EmergencyCalls.xml`,
 - `CallTranscripts.xml`,
 - `AIScaffolds.xml`,
-- `IncidentReport.xml`
+- `IncidentReports.xml`
 and to see a breakdown of transcriptText from 'CallTranscripts.xml' and missingData from `AIScaffolds.xml` as well as additionalInfo from 'DispatchReports.xml'.
 
 ### How it works 
