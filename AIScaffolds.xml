@@ -8,8 +8,9 @@
   <!ELEMENT creationDate (#PCDATA)>
   <!ELEMENT missingData (#PCDATA)>
 ]>
+
 <AIScaffolds>
-  <AIScaffold id="d8f2c727-88b4-435c-8610-3f332215a048">
+  <AIScaffold id="c6aa8355-0b39-4c2b-9b90-963c292bc879">
     <transcriptId>2e41ab99-172d-4481-855d-3fc27559da21</transcriptId>
     <content>George Washington injured</content>
     <creationDate>2026-11-23T16:15:39Z</creationDate>

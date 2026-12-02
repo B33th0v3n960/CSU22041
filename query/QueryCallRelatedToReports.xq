@@ -1,14 +1,14 @@
-declare function local:getCalls($incidentReport as element(incidentReport)) {
-  let $reportId := string($incidentReport/@id)
+declare function local:getCalls($IncidentReport as element(IncidentReport)) {
+  let $reportId := string($IncidentReport/@id)
   for $call in doc("../EmergencyCalls.xml")/EmergencyCalls/EmergencyCall
   where $call/incidentReportId = $reportId
   return $call
 };
 
-for $incidentReport in doc("../IncidentReport.xml")/incidentReports/incidentReport
-where contains(string($incidentReport/timeOfIncident),"2026-11-23")
+for $IncidentReport in doc("../IncidentReports.xml")/IncidentReports/IncidentReport
+where contains(string($IncidentReport/timeOfIncident),"2026-11-23")
 return 
 <emergencyCallsRelatedToIncident>
-  {$incidentReport/@id}
-  {local:getCalls($incidentReport)}
+  {$IncidentReport/@id}
+  {local:getCalls($IncidentReport)}
 </emergencyCallsRelatedToIncident>

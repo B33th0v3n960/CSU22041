@@ -1,12 +1,12 @@
-declare function local:getCalls($incidentReport as element(incidentReport)) {
-  let $reportId := string($incidentReport/@id)
+declare function local:getCalls($IncidentReport as element(IncidentReport)) {
+  let $reportId := string($IncidentReport/@id)
   for $call in doc("../EmergencyCalls.xml")/EmergencyCalls/EmergencyCall
   where $call/incidentReportId = $reportId
   return $call
 };
 
-declare function local:getInformant($incidentReport as element(incidentReport)) {
-  let $callIDs := local:getCalls($incidentReport)/@id
+declare function local:getInformant($IncidentReport as element(IncidentReport)) {
+  let $callIDs := local:getCalls($IncidentReport)/@id
   for $informant in doc("../Persons.xml")/Persons/Informant
   where $informant/callHistory/callId = $callIDs
   return <informant>
@@ -16,8 +16,8 @@ declare function local:getInformant($incidentReport as element(incidentReport)) 
     </informant>
 };
 
-declare function local:getGardaCallTaker($incidentReport as element(incidentReport)) {
-  let $callIDs := local:getCalls($incidentReport)/@id
+declare function local:getGardaCallTaker($IncidentReport as element(IncidentReport)) {
+  let $callIDs := local:getCalls($IncidentReport)/@id
   for $GardaCallTaker in doc("../Persons.xml")/Persons/GardaCallTaker
   where $GardaCallTaker/callHistory/callId = $callIDs
   return <GardaCallTaker>
@@ -29,15 +29,15 @@ declare function local:getGardaCallTaker($incidentReport as element(incidentRepo
 
 
 
-for $incidentReport in doc("../IncidentReport.xml")/incidentReports/incidentReport
-where contains(string($incidentReport/timeOfIncident),"2026-11-23")
+for $IncidentReport in doc("../IncidentReports.xml")/IncidentReports/IncidentReport
+where contains(string($IncidentReport/timeOfIncident),"2026-11-23")
 return 
 <peopleInvolvedComparison>
   <peopleInvolvedCalls>
-    {local:getInformant($incidentReport)}
-    {local:getGardaCallTaker($incidentReport)}
+    {local:getInformant($IncidentReport)}
+    {local:getGardaCallTaker($IncidentReport)}
   </peopleInvolvedCalls>
   <peopleInvolvedReport>
-    {$incidentReport/peopleInvolved/*}
+    {$IncidentReport/peopleInvolved/*}
   </peopleInvolvedReport>
 </peopleInvolvedComparison>
