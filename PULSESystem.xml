@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE PULSESystem [
-  <!ELEMENT PULSESystem (reportCount,reportCountOpenCases,reportCountClosedCases,SystemStatus)>
+  <!ELEMENT PULSESystem (reportCount,reportCountOpenCases,reportCountClosedCases,systemStatus)>
   <!ELEMENT reportCount (#PCDATA)>
   <!ELEMENT reportCountOpenCases (#PCDATA)>
   <!ELEMENT reportCountClosedCases (#PCDATA)>
-  <!ELEMENT SystemStatus (#PCDATA)>
+  <!ELEMENT systemStatus (#PCDATA)>
 ]>
 <PULSESystem>
   <reportCount>1337</reportCount>
   <reportCountOpenCases>100</reportCountOpenCases>
   <reportCountClosedCases>1237</reportCountClosedCases>
-  <SystemStatus>OK</SystemStatus>
+  <systemStatus>OK</systemStatus>
 </PULSESystem>
